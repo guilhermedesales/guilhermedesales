@@ -47,8 +47,8 @@
 
 <br/>
 
-Estudo **Ciência da Computação** e trabalho como estagiário de desenvolvimento backend.
-Meu foco principal é **Spring Boot (Java)**, mas no estágio também atuo com **.NET (C#)** e estou começando a explorar o frontend com **React, Vite e Tailwind**.
+Estudo **Ciência da Computação** na UVA e meu projeto principal é o **NoPonto**, app de transporte público do Rio de Janeiro com ônibus, BRT e trem em tempo real, que defendi como TCC com conceito 9 e continuo evoluindo como produto.
+Meu foco principal é backend com **Spring Boot (Java)** e **.NET (C#)**, e também trabalho com frontend em **React Native, React, Vite e Tailwind**.
 
 O que me move é escrever código que faça sentido — com responsabilidades bem definidas, autenticação pensada desde o início e uma arquitetura que permita o projeto crescer sem virar um problema.
 
@@ -164,6 +164,17 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
   <tbody>
     <tr>
       <td>
+        <a href="https://github.com/UVAEstudantes/noponto-frontend"><b>NoPonto</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/UVAEstudantes/noponto-backend">backend</a>
+        &nbsp;·&nbsp;
+        <a href="https://uvaestudantes.github.io/noponto-website/">site</a>
+      </td>
+      <td>App de transporte público do Rio de Janeiro com ônibus, BRT e trem em tempo real, previsão de chegada, monitoramento de parada com notificações e rotinas de viagem. TCC defendido com conceito 9 e em evolução contínua como produto</td>
+      <td><sub>React Native · Expo · .NET 9 · PostgreSQL · Redis · SignalR</sub></td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/guilhermedesales/authAPI"><b>Auth API</b></a>
       </td>
       <td>
@@ -179,13 +190,6 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
       </td>
       <td>Sistema de gestão de tarefas com autenticação JWT, categorias, status e dashboard analítico</td>
       <td><sub>Spring Boot · React · PostgreSQL · Docker · Vite</sub></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/UVAEstudantes/noponto-frontend"><b>NoPonto</b></a>
-      </td>
-      <td>Sistema de transporte público do Rio com informações em tempo real de linhas, paradas e rotas</td>
-      <td><sub>React Native · .NET 9 · PostgreSQL · Expo</sub></td>
     </tr>
     
   </tbody>
