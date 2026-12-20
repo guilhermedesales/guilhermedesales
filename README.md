@@ -96,12 +96,10 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
 <!--                                                                           -->
 <!--   Todos os cards usam dados reais do GitHub via API pública.              -->
 <!--   Widgets:                                                                -->
-<!--     • github-readme-stats — Anurag Hazra (stats + languages)             -->
+<!--     • github-stats-extended — sucessor mantido (stats + languages)      -->
 <!--     • streak-stats — DenverCoder1                                        -->
-<!--     • github-readme-activity-graph — Ashutosh00710                       -->
 <!--                                                                           -->
-<!--   Se os cards não carregarem, pode ser rate-limit do Vercel.             -->
-<!--   Nesse caso, faça deploy próprio do github-readme-stats.                -->
+<!--   Se os cards não carregarem, pode ser rate-limit da instância pública.  -->
 <!--                                                                           -->
 <!-- ═════════════════════════════════════════════════════════════════════════ -->
 
@@ -117,14 +115,16 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
   <tr>
     <td style="border:none;">
       <img 
-        src="https://github-readme-stats-sigma-five.vercel.app/api?username=guilhermedesales&show_icons=true&hide_border=true&border_radius=0&bg_color=00000000&title_color=8b5cf6&icon_color=6366f1&text_color=c9d1d9&ring_color=8b5cf6&include_all_commits=true&locale=pt-br&rank_icon=github" 
+        src="https://github-stats-extended.vercel.app/api?username=guilhermedesales&show_icons=true&hide_border=true&border_radius=0&bg_color=00000000&title_color=8b5cf6&icon_color=6366f1&text_color=c9d1d9&ring_color=8b5cf6&include_all_commits=true&locale=pt-br&rank_icon=github" 
         height="170"
+        alt="Estatísticas do GitHub"
       />
     </td>
     <td style="border:none; padding-left:14px;">
       <img 
         src="https://streak-stats.demolab.com?user=guilhermedesales&hide_border=true&background=00000000&ring=8b5cf6&fire=8b5cf6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=8b949e&stroke=00000000&currStreakNum=e6edf3&sideNums=e6edf3&locale=pt_BR" 
         height="170"
+        alt="Sequência de contribuições"
       />
     </td>
   </tr>
@@ -133,17 +133,9 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
 
 <p align="center">
   <img 
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=guilhermedesales&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&langs_count=6&locale=pt-br" 
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=guilhermedesales&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&langs_count=6&locale=pt-br" 
     height="170"
-  />
-</p>
-
-<br/>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermedesales&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=6366f1&area=true&area_color=8b5cf6&hide_border=true"
-    width="95%"
+    alt="Linguagens mais usadas"
   />
 </p>
 
