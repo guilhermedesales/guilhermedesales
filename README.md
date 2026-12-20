@@ -47,8 +47,8 @@
 
 <br/>
 
-Estudo **Ciência da Computação** e trabalho como estagiário de desenvolvimento backend.
-Meu foco principal é **Spring Boot (Java)**, mas no estágio também atuo com **.NET (C#)** e estou começando a explorar o frontend com **React, Vite e Tailwind**.
+Estudo **Ciência da Computação** na UVA e meu projeto principal é o **NoPonto**, app de transporte público do Rio de Janeiro com ônibus, BRT e trem em tempo real, que defendi como TCC com conceito 9 e continuo evoluindo como produto.
+Meu foco principal é backend com **Spring Boot (Java)** e **.NET (C#)**, e também trabalho com frontend em **React Native, React, Vite e Tailwind**.
 
 O que me move é escrever código que faça sentido — com responsabilidades bem definidas, autenticação pensada desde o início e uma arquitetura que permita o projeto crescer sem virar um problema.
 
@@ -96,12 +96,10 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
 <!--                                                                           -->
 <!--   Todos os cards usam dados reais do GitHub via API pública.              -->
 <!--   Widgets:                                                                -->
-<!--     • github-readme-stats — Anurag Hazra (stats + languages)             -->
+<!--     • github-stats-extended — sucessor mantido (stats + languages)      -->
 <!--     • streak-stats — DenverCoder1                                        -->
-<!--     • github-readme-activity-graph — Ashutosh00710                       -->
 <!--                                                                           -->
-<!--   Se os cards não carregarem, pode ser rate-limit do Vercel.             -->
-<!--   Nesse caso, faça deploy próprio do github-readme-stats.                -->
+<!--   Se os cards não carregarem, pode ser rate-limit da instância pública.  -->
 <!--                                                                           -->
 <!-- ═════════════════════════════════════════════════════════════════════════ -->
 
@@ -117,14 +115,16 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
   <tr>
     <td style="border:none;">
       <img 
-        src="https://github-readme-stats-sigma-five.vercel.app/api?username=guilhermedesales&show_icons=true&hide_border=true&border_radius=0&bg_color=00000000&title_color=8b5cf6&icon_color=6366f1&text_color=c9d1d9&ring_color=8b5cf6&include_all_commits=true&locale=pt-br&rank_icon=github" 
+        src="https://github-stats-extended.vercel.app/api?username=guilhermedesales&show_icons=true&hide_border=true&border_radius=0&bg_color=00000000&title_color=8b5cf6&icon_color=6366f1&text_color=c9d1d9&ring_color=8b5cf6&include_all_commits=true&locale=pt-br&rank_icon=github" 
         height="170"
+        alt="Estatísticas do GitHub"
       />
     </td>
     <td style="border:none; padding-left:14px;">
       <img 
         src="https://streak-stats.demolab.com?user=guilhermedesales&hide_border=true&background=00000000&ring=8b5cf6&fire=8b5cf6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&dates=8b949e&stroke=00000000&currStreakNum=e6edf3&sideNums=e6edf3&locale=pt_BR" 
         height="170"
+        alt="Sequência de contribuições"
       />
     </td>
   </tr>
@@ -133,17 +133,9 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
 
 <p align="center">
   <img 
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=guilhermedesales&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&langs_count=6&locale=pt-br" 
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=guilhermedesales&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&langs_count=6&locale=pt-br" 
     height="170"
-  />
-</p>
-
-<br/>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermedesales&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=6366f1&area=true&area_color=8b5cf6&hide_border=true"
-    width="95%"
+    alt="Linguagens mais usadas"
   />
 </p>
 
@@ -172,6 +164,17 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
   <tbody>
     <tr>
       <td>
+        <a href="https://github.com/UVAEstudantes/noponto-frontend"><b>NoPonto</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/UVAEstudantes/noponto-backend">backend</a>
+        &nbsp;·&nbsp;
+        <a href="https://uvaestudantes.github.io/noponto-website/">site</a>
+      </td>
+      <td>App de transporte público do Rio de Janeiro com ônibus, BRT e trem em tempo real, previsão de chegada, monitoramento de parada com notificações e rotinas de viagem. TCC defendido com conceito 9 e em evolução contínua como produto</td>
+      <td><sub>React Native · Expo · .NET 9 · PostgreSQL · Redis · SignalR</sub></td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/guilhermedesales/authAPI"><b>Auth API</b></a>
       </td>
       <td>
@@ -187,13 +190,6 @@ Não me considero especialista. Me considero alguém que estuda com consistênci
       </td>
       <td>Sistema de gestão de tarefas com autenticação JWT, categorias, status e dashboard analítico</td>
       <td><sub>Spring Boot · React · PostgreSQL · Docker · Vite</sub></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/UVAEstudantes/noponto-frontend"><b>NoPonto</b></a>
-      </td>
-      <td>Sistema de transporte público do Rio com informações em tempo real de linhas, paradas e rotas</td>
-      <td><sub>React Native · .NET 9 · PostgreSQL · Expo</sub></td>
     </tr>
     
   </tbody>
